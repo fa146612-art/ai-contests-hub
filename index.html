@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="2026년 12월~2027년 전 세계 AI 영상·이미지·3D 플랫폼 공식 콘테스트, 챌린지, 국내외 공모전 실시간 마감 레이더" />
-    <title>AI 콘테스트 레이더 — 전 플랫폼 공식 챌린지·공모전 허브</title>
+    <meta name="description" content="2026년 12월~2027년 전 세계 AI 콘테스트·챌린지·앰배서더·그랜트·무료 크레딧·오픈소스 툴 통합 레이더" />
+    <title>AI 기회 레이더 — 콘테스트 · 앰배서더 · 그랜트 · 크레딧·툴 통합 허브</title>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
       rel="stylesheet"
@@ -16,9 +16,9 @@
   <body>
     <header class="top-bar">
       <div class="container top-bar-inner">
-        <a href="./" class="brand" aria-label="AI 콘테스트 레이더 홈">
+        <a href="./" class="brand" aria-label="AI 기회 레이더 홈">
           <span class="brand-dot" aria-hidden="true"></span>
-          <span class="brand-name">AI 콘테스트 레이더</span>
+          <span class="brand-name">AI 기회 레이더</span>
         </a>
         <div class="top-bar-meta">
           <span id="live-kst-clock" class="kst-clock" aria-live="off">KST 불러오는 중</span>
@@ -38,25 +38,25 @@
     <main class="container main-content">
       <section class="hero" aria-labelledby="page-title">
         <div class="hero-copy">
-          <p class="eyebrow" id="meta-updated">2026년 12월 16일 기준 · 검증 완료 팩트만 수록</p>
-          <h1 id="page-title">지금 출품 가능한 AI 플랫폼 콘테스트·공모전</h1>
+          <p class="eyebrow" id="meta-updated">2026년 12월 17일 기준 · 검증 완료 팩트만 수록</p>
+          <h1 id="page-title">AI 콘테스트 · 앰배서더 · 그랜트 · 크레딧·툴 통합 레이더</h1>
           <p class="hero-sub">
-            한국시간(KST) 기준 자동 카운트다운 · 중복 출품 전략 · 공식 페이지 원클릭 이동
+            한국시간(KST) 자동 카운트다운 · 숨은 조건·함정 검수 · 공식 링크 원클릭 이동
           </p>
         </div>
 
         <div class="kpi-strip" role="group" aria-label="핵심 현황 요약">
           <button type="button" class="kpi-card" data-kpi="open">
-            <span class="kpi-label">접수 중</span>
+            <span class="kpi-label">전체 활성</span>
             <strong class="kpi-value" id="kpi-open">-</strong>
           </button>
           <button type="button" class="kpi-card kpi-urgent" data-kpi="soon">
-            <span class="kpi-label">7일 이내 마감</span>
+            <span class="kpi-label">7일 이내 임박</span>
             <strong class="kpi-value" id="kpi-soon">-</strong>
           </button>
-          <button type="button" class="kpi-card" data-kpi="free">
-            <span class="kpi-label">출품 무료</span>
-            <strong class="kpi-value" id="kpi-free">-</strong>
+          <button type="button" class="kpi-card" data-kpi="ambassador_grant">
+            <span class="kpi-label">앰배서더·그랜트</span>
+            <strong class="kpi-value" id="kpi-ag">-</strong>
           </button>
           <button type="button" class="kpi-card kpi-saved" data-kpi="saved">
             <span class="kpi-label">내 도전 리스트</span>
@@ -66,13 +66,14 @@
       </section>
 
       <section class="controls" aria-label="검색 및 필터">
-        <div class="category-tabs" role="tablist" aria-label="대회 분류">
+        <div class="category-tabs" role="tablist" aria-label="항목 분류">
           <button type="button" role="tab" class="tab-btn is-active" data-cat="all" aria-selected="true">전체</button>
-          <button type="button" role="tab" class="tab-btn" data-cat="platform" aria-selected="false">플랫폼 공식</button>
+          <button type="button" role="tab" class="tab-btn" data-cat="contest" aria-selected="false">콘테스트·챌린지</button>
+          <button type="button" role="tab" class="tab-btn" data-cat="ambassador" aria-selected="false">앰배서더</button>
+          <button type="button" role="tab" class="tab-btn" data-cat="grant" aria-selected="false">그랜트</button>
+          <button type="button" role="tab" class="tab-btn" data-cat="perk" aria-selected="false">크레딧·특가·툴</button>
           <button type="button" role="tab" class="tab-btn" data-cat="korea" aria-selected="false">국내 공모전</button>
-          <button type="button" role="tab" class="tab-btn" data-cat="global" aria-selected="false">일본·해외</button>
-          <button type="button" role="tab" class="tab-btn" data-cat="ongoing" aria-selected="false">상시 크레딧</button>
-          <button type="button" role="tab" class="tab-btn" data-cat="saved" aria-selected="false">내 도전 ★</button>
+          <button type="button" role="tab" class="tab-btn" data-cat="saved" aria-selected="false">내 리스트 ★</button>
         </div>
 
         <div class="search-sort-row">
@@ -81,7 +82,7 @@
             <input
               type="search"
               id="search-input"
-              placeholder="검색 (예: PixVerse, Kling, Nano Banana, 무료, 크레딧...)"
+              placeholder="검색 (예: HappyWan, SandBase, Firecrawl, Manto, Craft Flow, 그랜트...)"
               autocomplete="off"
             />
           </label>
@@ -90,18 +91,18 @@
             <select id="sort-select">
               <option value="deadline">마감 임박순</option>
               <option value="efficiency">추천 효율순</option>
-              <option value="prize">상금 규모순</option>
+              <option value="prize">상금·규모순</option>
             </select>
           </label>
         </div>
 
         <div class="filter-chips" role="group" aria-label="세부 조건 필터">
           <button type="button" class="chip-btn" data-chip="soon" aria-pressed="false">7일 이내 임박</button>
-          <button type="button" class="chip-btn" data-chip="free" aria-pressed="false">출품 무료</button>
+          <button type="button" class="chip-btn" data-chip="free" aria-pressed="false">무료 참여</button>
           <button type="button" class="chip-btn" data-chip="video" aria-pressed="false">영상</button>
           <button type="button" class="chip-btn" data-chip="image" aria-pressed="false">이미지</button>
-          <button type="button" class="chip-btn" data-chip="3d" aria-pressed="false">3D·게임</button>
-          <button type="button" class="chip-btn" data-chip="credits" aria-pressed="false">크레딧 지급</button>
+          <button type="button" class="chip-btn" data-chip="builder" aria-pressed="false">3D·개발·웹3</button>
+          <button type="button" class="chip-btn" data-chip="credits" aria-pressed="false">크레딧·플랜</button>
           <button type="button" class="chip-btn" data-chip="highprize" aria-pressed="false">$10K+ 고액</button>
           <button type="button" class="chip-btn" data-chip="showExpired" aria-pressed="false">마감 포함</button>
           <button type="button" class="chip-reset" id="reset-filters" hidden>초기화</button>
@@ -127,18 +128,24 @@
           <div class="accordion-body">
             <ul class="strategy-list">
               <li>
-                <strong>효율 최상 단타</strong> — <b>Picsart Winter Magic</b>(12-23 00:00 KST, $25,000, 외부 Nano Banana 3 이미지 허용) 및
-                <b>Higgsfield Arena</b>(12-17 05:00 KST, $500,000 풀 93명 시상).
+                <strong>즉시 무료 크레딧 + 단타 최상</strong> — <b>SandBase HappyWan</b>(X 팔로우·리포스트만으로 영상 제출 없이 <b>$10 크레딧 즉시 지급</b>, 전 모델 사용 가능) ·
+                <b>Picsart Winter Magic</b>(12-23 00:00 KST, $25,000, 외부 Nano Banana 3 이미지 허용).
               </li>
               <li>
                 <strong>작품 1편 중복 출품 조합</strong> — 툴 자유·무료 출품인 <b>Chroma Awards</b>(01-08 KST) + <b>Flick AI</b>(01-15) +
-                <b>OMNI TOKYO</b>(01-01)에 <b>PixVerse PTC 크레딧 환급</b>을 얹어 현금·크레딧 동시 공략.
+                <b>OMNI TOKYO</b>(01-01)에 <b>PixVerse PTC 크레딧 환급</b>을 얹고, HappyWan 영상은 <b>Pollo AI</b> + <b>SandBase</b> 동시 응모.
               </li>
               <li>
-                <strong>충돌 주의 (부산국제단편영화제)</strong> — 한국 최초 상영 원칙이 있어 유튜브·SNS 공개가 필수인 플랫폼 챌린지(AKOOL·Magnific·Xelta 등)와 같은 작품으로 중복 출품 불가.
+                <strong>특가·툴 함정 주의</strong> — <b>Manto $9.99 HappyWan 무제한</b>은 24시간이 아니라 <b>매일 1시간·480p 고정</b> 패스.
+                <b>Craft Flow</b>는 구글 공식이 아닌 비공식 오픈소스 플러그인이므로 약관·세션 리스크 검토 후 보조 계정 사용 권장.
               </li>
               <li>
-                <strong>전용 환경·로고 함정</strong> — Magnific × Kling은 일반 Kling이 아닌 Magnific 내부 Space 생성분만 인정. AKOOL은 상단 로고 고정 필수. SIADAFF는 성인 출품료 99,000원 유료.
+                <strong>앰배서더·그랜트 문턱 주의</strong> — <b>kwirk Creator Cup</b>은 팔로워 1만+ 우선 선발 및 상금 임의 배분,
+                <b>Firecrawl</b>·<b>Web3 그랜트 4종(ChainGPT·GOAT·Nosana·Circle)</b>은 단순 영상 제작이 아닌 실제 앱·인프라 빌더 대상.
+              </li>
+              <li>
+                <strong>대회 충돌 주의</strong> — <b>부산국제단편영화제</b>는 한국 최초 상영 원칙으로 SNS 공개 챌린지 출품작과 중복 불가.
+                <b>Magnific × Kling</b>은 Magnific 내부 Space 전용, <b>AKOOL</b>은 상단 로고 고정 필수, <b>SIADAFF</b>는 성인 출품료 99,000원 유료.
               </li>
             </ul>
           </div>
@@ -162,7 +169,7 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>기준 시점: 2026년 12월 16일 20:50 KST · 각 행사의 마감·약관은 주최 측 사정으로 변경될 수 있으므로 공식 페이지 최종 확인 필수.</p>
+        <p>기준 시점: 2026년 12월 17일 06:00 KST · 각 행사·앰배서더·그랜트 약관은 주최 측 사정으로 변경될 수 있으므로 공식 페이지 최종 확인 필수.</p>
         <p class="footer-sub">내 도전 상태·메모는 현재 브라우저(localStorage)에만 안전하게 저장됩니다.</p>
       </div>
     </footer>

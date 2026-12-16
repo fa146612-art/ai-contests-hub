@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "AI 콘테스트 레이더",
-    "updatedAt": "2026-12-16T20:50:00+09:00",
-    "updatedLabel": "2026년 12월 16일 20:50 KST 기준",
-    "totalTrackedPlatforms": 35
+    "title": "AI 기회 레이더",
+    "updatedAt": "2026-12-17T06:00:00+09:00",
+    "updatedLabel": "2026년 12월 17일 06:00 KST 기준",
+    "totalTrackedPlatforms": 50
   },
   "contests": [
     {
@@ -1210,6 +1210,575 @@
         "상시"
       ],
       "url": "https://tensor.art"
+    },
+    {
+      "id": "sandbase-happywan-event",
+      "name": "SandBase × HappyWan 무료 $10 크레딧 + $5,000 챌린지",
+      "platform": "SandBase",
+      "category": "platform",
+      "categories": [
+        "contest",
+        "perk"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-31T23:59:00Z",
+      "deadlineDisplay": "2027-01-01 08:59 KST (12-31 23:59 UTC)",
+      "statusType": "timed",
+      "prizeHeadline": "무조건 무료 $10 크레딧 + 총 $5,000 크레딧 (39명)",
+      "prizeDetail": "① X 팔로우·좋아요·리포스트만으로 $10 크레딧 즉시 지급(영상 제출 불필요, SandBase 전 모델 사용 가능) / ② 챌린지 1등 $1,000(1명)·2등 $500(3명)·3등 $200(5명)·우수 $50(30명)",
+      "prizeUsdEstimate": 5000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (1인 최대 10편 제출)",
+      "efficiencyRank": 97,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "HappyWan 또는 HappyWan Prime 제작 영상 (타 플랫폼 생성분도 인정, 편집·음악 허용)",
+      "specs": "공개 X 계정에 영상 원글 게시(@SandbaseAI 필수 태그 + #HappyWan) 후 이벤트 페이지에 링크 제출 / 심사: 창의성 30·퀄리티 30·스토리 20·모델활용 10·X반응 10",
+      "caution": "$5,000 보상은 현금이 아닌 출금 불가 SandBase 크레딧(12개월 유효). 일일 무료 크레딧 한도 소진 시 대기 가능. Pollo HappyWan 출품작과 중복 응모 가능.",
+      "tags": [
+        "영상",
+        "HappyWan",
+        "무료크레딧",
+        "강력추천",
+        "중복유리"
+      ],
+      "url": "https://www.sandbase.ai/event/happywan"
+    },
+    {
+      "id": "kwirk-creator-cup",
+      "name": "kwirk Creator Cup (월간 $20,000 + 무료 Ultra)",
+      "platform": "kwirk.ai",
+      "category": "ambassador",
+      "categories": [
+        "contest",
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "매월 상시 운영 (파트너 승인 필수)",
+      "statusType": "ongoing",
+      "prizeHeadline": "매월 최대 $20,000 + Ultra 무료 (월 34,200 크레딧)",
+      "prizeDetail": "승인된 파트너에게 Ultra 플랜 무료(월 600영상·34,200 크레딧) + 매월 우수 게시물 최대 $20,000 배분 + Seedance 2.6 얼리액세스 + 추천 10% 수익",
+      "prizeUsdEstimate": 20000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (SNS 미션 선행 후 파트너 심사)",
+      "efficiencyRank": 70,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "kwirk.ai 제작 영상 + X·인스타·틱톡·유튜브·페북 공개 게시(@kwirk_ai #kwirkcup)",
+      "specs": "1단계 X 팔로우 + 지정 게시물 2건 좋아요·리포스트·인용 → 2단계 인스타·틱톡 팔로우 → 3단계 파트너 신청(24시간 내 회신)",
+      "caution": "승인된 파트너만 수상 가능하며 '실제 팔로워 10,000명 이상 우선 선발' 명시. 상금 배분 전액 회사 재량. 신규 SMS 100크레딧은 일부 국가 한정.",
+      "tags": [
+        "영상",
+        "앰배서더",
+        "월간상금",
+        "팔로워조건주의"
+      ],
+      "url": "https://kwirk.ai/challenge"
+    },
+    {
+      "id": "manto-unlimited-happywan",
+      "name": "Manto — Unlimited HappyWan Daily Pass ($9.99 특가)",
+      "platform": "Manto (구 Frameo)",
+      "category": "perk",
+      "categories": [
+        "perk"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "기간 한정 오퍼 (상시 판매 중)",
+      "statusType": "ongoing",
+      "prizeHeadline": "$9.99 — 매일 1시간 HappyWan 무제한 생성",
+      "prizeDetail": "구매 시각 기준 매일 1시간 속도·횟수 제한 없이 HappyWan 무제한 생성 (최대 45초 원테이크, 최대 70개 레퍼런스, 추가 시간 30분~6시간 유료 충전 가능)",
+      "prizeUsdEstimate": 0,
+      "hasCredits": true,
+      "isFree": false,
+      "entryFeeText": "유료 패스 ($9.99)",
+      "efficiencyRank": 84,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "Manto 웹 플랫폼 내 HappyWan (Wan 4.0) 사용",
+      "specs": "단일 생성 최대 45초 원테이크, 네이티브 오디오, 최대 70개 멀티 레퍼런스(캐릭터·장소·소품·무드)",
+      "caution": "핵심 제약: 24시간 무제한이 아닌 '매일 1시간 한정'이며, 생성 해상도가 480p로 고정됨. 대량 샷 테스트·프리비즈·업스케일 전단계 용도에 적합.",
+      "tags": [
+        "영상",
+        "HappyWan",
+        "특가",
+        "480p주의"
+      ],
+      "url": "https://manto.ai/en/models/unlimited-happywan"
+    },
+    {
+      "id": "craft-flow-plugin",
+      "name": "Craft Flow — Antigravity 오픈소스 AI 창작 스튜디오 플러그인",
+      "platform": "Craft Flow (오픈소스 / GitHub)",
+      "category": "perk",
+      "categories": [
+        "perk"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "video",
+        "image",
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "오픈소스 상시 무료",
+      "statusType": "ongoing",
+      "prizeHeadline": "API 키 0개 · 기존 Google Flow 크레딧 로컬 연동",
+      "prizeDetail": "Google Flow 멤버십 크레딧으로 이미지·영상 생성, 대화형 AI 영상 편집, 4단계 3D 깊이 레이어 분리 + 8K, 편집 가능 SVG 텍스트, 다중 Gmail 전환·7일 초안 복구",
+      "prizeUsdEstimate": 0,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료 오픈소스 (Google Flow 멤버십 별도)",
+      "efficiencyRank": 86,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "Google Antigravity + Google Flow 멤버십 계정",
+      "specs": "GitHub 오픈소스(ZSeven-W/craft-flow) 로컬 설치형 워크플로우 플러그인",
+      "caution": "구글 공식 도구가 아닌 서드파티 비공식 오픈소스 플러그인. 다중 계정 전환·자동화 시 서비스 약관 및 세션 보안 리스크 검토 후 보조 계정 사용 권장.",
+      "tags": [
+        "툴",
+        "오픈소스",
+        "Antigravity",
+        "Google Flow",
+        "비공식주의"
+      ],
+      "url": "https://github.com/ZSeven-W/craft-flow"
+    },
+    {
+      "id": "ambassador-firecrawl",
+      "name": "Firecrawl Founding Ambassadors (창립 앰배서더 100명)",
+      "platform": "Firecrawl",
+      "category": "ambassador",
+      "categories": [
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "창립 멤버 100명 선착순·심사 모집",
+      "statusType": "check",
+      "prizeHeadline": "월 250K~1M 크레딧 + 게시물당 최대 $1,500 + 바운티 $2,500",
+      "prizeDetail": "월 250K(Ambassador)~1M(Fellow) 크레딧 / 승인 데모·스레드·오픈소스 게시물 7일 도달 기반 최대 $1,500(월 상한 $2,500) / 격주 빌드 바운티 $2,500 / 제휴 수익 25%",
+      "prizeUsdEstimate": 5000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원 (빌더 심사)",
+      "efficiencyRank": 94,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "Firecrawl·Alexandria 기반 제품·데모·오픈소스 출시 빌더",
+      "specs": "Cursor·Claude·Supabase 기존 앰배서더는 패스트트랙 심사 지원",
+      "caution": "단순 영상 크리에이터가 아닌 개발·빌더(웹 스크래핑·AI 에이전트 제품 출시) 중심 모집.",
+      "tags": [
+        "앰배서더",
+        "빌더",
+        "현금",
+        "크레딧",
+        "선착순"
+      ],
+      "url": "https://www.firecrawl.dev/ambassadors"
+    },
+    {
+      "id": "ambassador-capy",
+      "name": "Capy Ambassadors (캐피 앰배서더)",
+      "platform": "Capy AI",
+      "category": "ambassador",
+      "categories": [
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 지원",
+      "statusType": "ongoing",
+      "prizeHeadline": "Capy Max 무료 플랜 + 추가 크레딧 + 밋업 지원금",
+      "prizeDetail": "1개 조직 Capy Max 무료 플랜 + 에이전트 스웜 추가 크레딧 + 신기능 얼리 액세스 + 굿즈·지역 밋업 예산 지원",
+      "prizeUsdEstimate": 1000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원",
+      "efficiencyRank": 76,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "Capy AI 에이전트 활용 개발자·커뮤니티 빌더",
+      "specs": "공식 앰배서더 폼 지원 후 선발",
+      "caution": "직접 현금 상금보다는 무료 Max 플랜·크레딧·행사 스폰서십 중심.",
+      "tags": [
+        "앰배서더",
+        "빌더",
+        "무료플랜",
+        "크레딧"
+      ],
+      "url": "https://capy.ai/ambassadors"
+    },
+    {
+      "id": "ambassador-higgsfield",
+      "name": "Higgsfield Creator Partnership Program (크리에이터 파트너)",
+      "platform": "Higgsfield",
+      "category": "ambassador",
+      "categories": [
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "video",
+        "image"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 지원",
+      "statusType": "ongoing",
+      "prizeHeadline": "무료 월간 플랜·대량 크레딧 + 제휴 25%(12개월)",
+      "prizeDetail": "매월 무료 플랜 + 프로젝트별 추가 커스텀 크레딧 + 신규 영상·이미지 모델 우선 액세스 + 추천 구독 25% 수익(12개월) + Higgsfield Earn 조회수 보상 연계",
+      "prizeUsdEstimate": 3000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원 (포트폴리오 심사)",
+      "efficiencyRank": 93,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "AI 영상·이미지 크리에이터 (SNS·유튜브 포트폴리오 보유 유리)",
+      "specs": "Higgsfield 공식 파트너십 페이지에서 채널·포트폴리오 제출",
+      "caution": "영상 크리에이터에게 실질 혜택(무료 크레딧+최신 모델 우선 사용)이 가장 큰 앰배서더 중 하나.",
+      "tags": [
+        "앰배서더",
+        "영상",
+        "크레딧",
+        "제휴수익",
+        "강력추천"
+      ],
+      "url": "https://higgsfield.ai/creator-partnership-program"
+    },
+    {
+      "id": "ambassador-heygen",
+      "name": "HeyGen Geniverse Ambassador Program",
+      "platform": "HeyGen",
+      "category": "ambassador",
+      "categories": [
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 지원",
+      "statusType": "ongoing",
+      "prizeHeadline": "생성 크레딧(~5,000) + 커뮤니티 행사 지원금",
+      "prizeDetail": "HeyGen 아바타·영상 생성 크레딧 지원 + 워크숍·밋업 개최용 커뮤니티 펀드 그랜트 + 공식 블로그·뉴스레터 노출 + 비공개 팀 피드백 채널",
+      "prizeUsdEstimate": 1500,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원",
+      "efficiencyRank": 81,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "HeyGen 아바타·AI 영상 교육자·커뮤니티 리더·크리에이터",
+      "specs": "Geniverse 앰배서더 폼 신청",
+      "caution": "단순 콘텐츠 게시보다 커뮤니티 행사·교육·워크숍 활동 비중을 중시함.",
+      "tags": [
+        "앰배서더",
+        "영상",
+        "크레딧",
+        "행사지원"
+      ],
+      "url": "https://www.heygen.com/geniverse/ambassador-program"
+    },
+    {
+      "id": "ambassador-replit",
+      "name": "Replit Creator Program (리플릿 크리에이터)",
+      "platform": "Replit",
+      "category": "ambassador",
+      "categories": [
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 지원",
+      "statusType": "ongoing",
+      "prizeHeadline": "Replit 크리에이터 리소스·플랫폼 지원·네트워크",
+      "prizeDetail": "Replit 기반 툴·앱·콘텐츠·비즈니스를 만드는 크리에이터 공식 네트워크·홍보·플랫폼 리소스 지원",
+      "prizeUsdEstimate": 500,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원",
+      "efficiencyRank": 73,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "Replit 앱 제작·튜토리얼·콘텐츠 크리에이터",
+      "specs": "replit.com/creators 신청 폼 제출",
+      "caution": "바이브코딩·웹앱 제작 크리에이터 적합(순수 영상 제작과 결이 다름).",
+      "tags": [
+        "앰배서더",
+        "빌더",
+        "바이브코딩"
+      ],
+      "url": "https://replit.com/creators"
+    },
+    {
+      "id": "ambassador-mistral",
+      "name": "Mistral AI Ambassadors (미스트랄 앰배서더)",
+      "platform": "Mistral AI",
+      "category": "ambassador",
+      "categories": [
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 지원",
+      "statusType": "ongoing",
+      "prizeHeadline": "무료 API 크레딧 + 미공개 모델 얼리액세스 + VIP 초청",
+      "prizeDetail": "la Plateforme / Studio API 무료 크레딧 + 엔지니어 비공개 채널 + 공식 사이트·디스코드 등재 + 밋업·워크숍 VIP 초청",
+      "prizeUsdEstimate": 1000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원",
+      "efficiencyRank": 75,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "Mistral 모델 기반 기술 콘텐츠·오픈소스·커뮤니티 기여자",
+      "specs": "Mistral 공식 문서 내 앰배서더 페이지에서 지원",
+      "caution": "LLM 개발자·기술 커뮤니티 기여 실적이 심사 핵심.",
+      "tags": [
+        "앰배서더",
+        "빌더",
+        "API크레딧"
+      ],
+      "url": "https://docs.mistral.ai/resources/ambassadors"
+    },
+    {
+      "id": "ambassador-manus",
+      "name": "Manus Fellows Program (마누스 펠로우)",
+      "platform": "Manus",
+      "category": "ambassador",
+      "categories": [
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 지원",
+      "statusType": "ongoing",
+      "prizeHeadline": "Manus Pro 액세스 + 대량 크레딧 + 오프라인 행사 지원금",
+      "prizeDetail": "Manus Pro 이용권·행사별 수천 크레딧 지급 + 지역 AI 워크숍·밋업 개최 비용(stipend) 지원 + 글로벌 AI 에이전트 리더 네트워크",
+      "prizeUsdEstimate": 1500,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원",
+      "efficiencyRank": 80,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "AI 에이전트 워크플로우 실전 활용자·커뮤니티 오거나이저",
+      "specs": "manus.im/fellows 폼 제출",
+      "caution": "실제 오프라인/온라인 커뮤니티 워크숍 개최 계획을 제시하면 선정 유리.",
+      "tags": [
+        "앰배서더",
+        "빌더",
+        "크레딧",
+        "행사지원"
+      ],
+      "url": "https://manus.im/fellows"
+    },
+    {
+      "id": "ambassador-kimi",
+      "name": "Kimi AI Global Ambassador Program (키미 글로벌 앰배서더)",
+      "platform": "Kimi (Moonshot AI)",
+      "category": "ambassador",
+      "categories": [
+        "ambassador"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 지원",
+      "statusType": "ongoing",
+      "prizeHeadline": "컴퓨팅·플랫폼 크레딧 + 지역 커뮤니티 공식 후원",
+      "prizeDetail": "Kimi 모델(K3/K3.1 Pro 등) 활동 크레딧 지원 + 지역 개발자·유저 그룹 행사 공식 지원 + Moonshot AI 팀 직접 협업 채널",
+      "prizeUsdEstimate": 1000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원",
+      "efficiencyRank": 74,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "Kimi 기반 콘텐츠·커뮤니티·개발 생태계 확산 활동가",
+      "specs": "Kimi 공식 앰배서더 랜딩 페이지 접수",
+      "caution": "지역 커뮤니티 활성화 활동 중심.",
+      "tags": [
+        "앰배서더",
+        "빌더",
+        "크레딧"
+      ],
+      "url": "https://www.kimi.ai/lp/kimi-ambassador"
+    },
+    {
+      "id": "grant-chaingpt",
+      "name": "ChainGPT Web3 AI Grant ($1M 펀드)",
+      "platform": "ChainGPT",
+      "category": "grant",
+      "categories": [
+        "grant"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 심사",
+      "statusType": "ongoing",
+      "prizeHeadline": "최대 $20K API 크레딧 + $10K USDC (총 $1M 펀드)",
+      "prizeDetail": "Research(API $5K) / Builder(API $10K + $5K USDC) / Growth(API $20K + $10K USDC) 3단계 티어 지원",
+      "prizeUsdEstimate": 30000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원 (Web3·AI 프로젝트 심사)",
+      "efficiencyRank": 78,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "ChainGPT API·SDK를 통합하는 Web3·AI 서비스·연구팀",
+      "specs": "프로젝트 기획서·데모·팀 정보 제출 후 단계별 마일스톤 지급",
+      "caution": "콘텐츠 공모전이 아닌 실제 Web3+AI 소프트웨어 빌더·스타트업 대상 그랜트.",
+      "tags": [
+        "그랜트",
+        "Web3",
+        "고액상금",
+        "USDC",
+        "빌더"
+      ],
+      "url": "https://www.chaingpt.org/web3-ai-grant"
+    },
+    {
+      "id": "grant-goat",
+      "name": "GOAT Network AI Agent Builder Program",
+      "platform": "GOAT Network",
+      "category": "grant",
+      "categories": [
+        "grant"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 심사",
+      "statusType": "ongoing",
+      "prizeHeadline": "$2,000 기본 그랜트 ~ 최대 $1,000,000 투자 연계",
+      "prizeDetail": "에이전트 네이티브 Web3 앱 개발팀 대상 $2,000 초기 그랜트부터 최대 $1M Singularity 투자까지 단계별 지원",
+      "prizeUsdEstimate": 50000,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료 지원 (프로덕트 빌더)",
+      "efficiencyRank": 77,
+      "featured": false,
+      "fromUserImage": true,
+      "toolReq": "GOAT Network(Bitcoin L2) 위에서 구동되는 AI 에이전트 앱 개발팀",
+      "specs": "개발 로드맵·프로토타입 심사",
+      "caution": "실제 온체인·에이전트 제품 구현 역량 필수.",
+      "tags": [
+        "그랜트",
+        "Web3",
+        "고액상금",
+        "AI에이전트",
+        "빌더"
+      ],
+      "url": "https://www.goat.network/builder-program"
+    },
+    {
+      "id": "grant-nosana",
+      "name": "Nosana AI Compute Grants (분산 GPU 그랜트)",
+      "platform": "Nosana",
+      "category": "grant",
+      "categories": [
+        "grant"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 심사",
+      "statusType": "ongoing",
+      "prizeHeadline": "프로젝트당 최대 $50,000 (자금·분산 GPU 컴퓨트)",
+      "prizeDetail": "Nosana 분산 GPU 네트워크 위에 AI 추론 앱·인프라·툴을 구축하는 팀에게 최대 $50,000 규모 지원",
+      "prizeUsdEstimate": 50000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 지원",
+      "efficiencyRank": 82,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "분산 GPU 추론·오픈소스 AI 모델 배포·인프라 개발팀",
+      "specs": "nosana.com/grants 또는 grants.nosana.com 접수",
+      "caution": "GPU 파이프라인·컨테이너 배포가 가능한 개발자/팀에 적합(영상 제작자도 로컬 모델 추론 툴 빌드 시 지원 가능).",
+      "tags": [
+        "그랜트",
+        "GPU",
+        "고액상금",
+        "빌더"
+      ],
+      "url": "https://nosana.com/grants/",
+      "altUrl": "https://grants.nosana.com"
+    },
+    {
+      "id": "grant-circle",
+      "name": "Circle Developer Grant Program (USDC 그랜트)",
+      "platform": "Circle",
+      "category": "grant",
+      "categories": [
+        "grant"
+      ],
+      "region": "글로벌",
+      "mediaTypes": [
+        "builder"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 심사",
+      "statusType": "ongoing",
+      "prizeHeadline": "$5,000 ~ $100,000 USDC (마일스톤 지급)",
+      "prizeDetail": "Circle 개발자 플랫폼(USDC·Arc·결제/에이전트 결제 인프라) 통합 빌더에게 $5K~$100K USDC 마일스톤 지원",
+      "prizeUsdEstimate": 100000,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료 지원",
+      "efficiencyRank": 83,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "Circle SDK·USDC 결제·AI 에이전트 상거래 연동 개발팀",
+      "specs": "사업·기술 마일스톤 달성 시 분할 지급",
+      "caution": "가장 공신력 높은 USDC 개발 그랜트이나, 실서비스 개발 및 마일스톤 검증 필수.",
+      "tags": [
+        "그랜트",
+        "USDC",
+        "고액상금",
+        "빌더"
+      ],
+      "url": "https://www.circle.com/grant"
     }
   ],
   "otherFestivals": [

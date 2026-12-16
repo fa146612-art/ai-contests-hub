@@ -23,7 +23,7 @@ const state = {
     free: false,
     video: false,
     image: false,
-    "3d": false,
+    builder: false,
     credits: false,
     highprize: false,
     showExpired: false,
@@ -32,6 +32,14 @@ const state = {
   memos: loadJson(STORAGE_MEMO_KEY, {}),
   activeDialogId: null,
 };
+
+function getItemCategories(c) {
+  if (Array.isArray(c.categories) && c.categories.length > 0) return c.categories;
+  if (c.category === "korea") return ["contest", "korea"];
+  if (c.category === "platform" || c.category === "global") return ["contest"];
+  if (c.category === "ongoing") return ["perk"];
+  return [c.category || "contest"];
+}
 
 let temporalReady = false;
 
@@ -69,14 +77,22 @@ async function ensureTemporal() {
 
 function computeCountdown(contest) {
   if (!contest.deadline) {
+    const cats = getItemCategories(contest);
     if (contest.statusType === "ongoing") {
+      const label = cats.includes("ambassador")
+        ? "앰배서더 상시"
+        : cats.includes("grant")
+          ? "그랜트 상시"
+          : cats.includes("perk")
+            ? "크레딧·툴 상시"
+            : "상시 운영";
       return {
         expired: false,
         urgent: false,
         soon: false,
         daysLeft: 9999,
         sortMs: Number.MAX_SAFE_INTEGER - 1000,
-        badgeText: "상시 운영",
+        badgeText: label,
         badgeClass: "badge-open",
       };
     }
@@ -86,7 +102,7 @@ function computeCountdown(contest) {
       soon: true,
       daysLeft: 1,
       sortMs: Date.now() + 86400000,
-      badgeText: "마감 확인 필요",
+      badgeText: cats.includes("ambassador") ? "선착순·심사 모집" : "마감 확인 필요",
       badgeClass: "badge-soon",
     };
   }
@@ -290,11 +306,14 @@ function getFilteredContests() {
   }));
 
   const filtered = enriched.filter((c) => {
+    const cats = getItemCategories(c);
     if (!state.chips.showExpired && c.timing.expired) return false;
 
     if (state.category === "saved") {
       if (!c.track) return false;
-    } else if (state.category !== "all" && c.category !== state.category) {
+    } else if (state.category === "ambassador_grant") {
+      if (!cats.includes("ambassador") && !cats.includes("grant")) return false;
+    } else if (state.category !== "all" && !cats.includes(state.category)) {
       return false;
     }
 
@@ -302,7 +321,13 @@ function getFilteredContests() {
     if (state.chips.free && !c.isFree) return false;
     if (state.chips.video && !c.mediaTypes.includes("video")) return false;
     if (state.chips.image && !c.mediaTypes.includes("image")) return false;
-    if (state.chips["3d"] && !c.mediaTypes.includes("3d")) return false;
+    if (
+      state.chips.builder &&
+      !c.mediaTypes.includes("3d") &&
+      !c.mediaTypes.includes("builder")
+    ) {
+      return false;
+    }
     if (state.chips.credits && !c.hasCredits) return false;
     if (state.chips.highprize && (c.prizeUsdEstimate || 0) < 10000) return false;
 
@@ -343,12 +368,15 @@ function getFilteredContests() {
 function updateKpis(enriched) {
   const active = enriched.filter((c) => !c.timing.expired);
   const soon = active.filter((c) => c.timing.soon);
-  const free = active.filter((c) => c.isFree);
+  const ag = active.filter((c) => {
+    const cats = getItemCategories(c);
+    return cats.includes("ambassador") || cats.includes("grant");
+  });
   const saved = enriched.filter((c) => Boolean(c.track));
 
   document.getElementById("kpi-open").textContent = `${active.length}건`;
   document.getElementById("kpi-soon").textContent = `${soon.length}건`;
-  document.getElementById("kpi-free").textContent = `${free.length}건`;
+  document.getElementById("kpi-ag").textContent = `${ag.length}건`;
   document.getElementById("kpi-saved").textContent = `${saved.length}건`;
 }
 
@@ -651,9 +679,12 @@ function bindEvents() {
       if (target === "soon") {
         state.chips.soon = true;
         document.querySelector('.chip-btn[data-chip="soon"]')?.setAttribute("aria-pressed", "true");
-      } else if (target === "free") {
-        state.chips.free = true;
-        document.querySelector('.chip-btn[data-chip="free"]')?.setAttribute("aria-pressed", "true");
+      } else if (target === "ambassador_grant") {
+        state.category = "ambassador_grant";
+        for (const t of document.querySelectorAll(".tab-btn")) {
+          t.classList.remove("is-active");
+          t.setAttribute("aria-selected", "false");
+        }
       } else if (target === "saved") {
         state.category = "saved";
         for (const t of document.querySelectorAll(".tab-btn")) {
