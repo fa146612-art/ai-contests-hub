@@ -1,0 +1,1307 @@
+{
+  "meta": {
+    "title": "AI 콘테스트 레이더",
+    "updatedAt": "2026-12-16T20:50:00+09:00",
+    "updatedLabel": "2026년 12월 16일 20:50 KST 기준",
+    "totalTrackedPlatforms": 35
+  },
+  "contests": [
+    {
+      "id": "higgsfield-arena-prompt-battle",
+      "name": "Arena Prompt Battle (아레나 프롬프트 배틀)",
+      "platform": "Higgsfield",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-16T20:00:00Z",
+      "deadlineDisplay": "2026-12-17 05:00 KST (12-16 20:00 UTC)",
+      "statusType": "timed",
+      "prizeHeadline": "총 $500,000 (93명 시상)",
+      "prizeDetail": "1등 $25,000 / 2등 $15,000 / 3등 $10,000 / 4~93등 각 $5,000",
+      "prizeUsdEstimate": 500000,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료 (구독자/플랫폼 참여)",
+      "efficiencyRank": 98,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "Higgsfield Arena 내 레퍼런스 1개 이상 포함 고난도 영상 프롬프트 제출",
+      "specs": "익명 AI 모델 2종 생성 결과를 커뮤니티 블라인드 투표로 평가",
+      "caution": "한국시간 12월 17일 새벽 5시 마감 초임박. 프롬프트 단타 참여 가능.",
+      "tags": [
+        "프롬프트",
+        "영상",
+        "고액상금",
+        "오늘마감"
+      ],
+      "url": "https://higgsfield.ai/contests",
+      "altUrl": "https://higgsfield.ai/arena"
+    },
+    {
+      "id": "vidu-ad-challenge",
+      "name": "Vidu AD Challenge (광고 숏폼 챌린지)",
+      "platform": "Vidu",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "deadlineDisplay": "2026-12-17 마감",
+      "statusType": "date",
+      "prizeHeadline": "제출 300 + 홍보 500 크레딧",
+      "prizeDetail": "참가 제출 시 300 크레딧 지급 + SNS 홍보 인증 시 추가 500 크레딧",
+      "prizeUsdEstimate": 20,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 72,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Vidu AI 생성 상업·이커머스 판매용 숏폼 영상",
+      "specs": "공식 Vidu Activities 탭에서 접수",
+      "caution": "현금 상금보다 크레딧 회수 목적의 단기 참가형 이벤트.",
+      "tags": [
+        "영상",
+        "광고",
+        "크레딧"
+      ],
+      "url": "https://www.vidu.com"
+    },
+    {
+      "id": "akool-ai-film-challenge",
+      "name": "AKOOL AI Film Challenge (AI 필름 챌린지)",
+      "platform": "AKOOL",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-20T23:59:00-08:00",
+      "deadlineDisplay": "2026-12-20 마감 (발표 2027-01-15)",
+      "statusType": "date",
+      "prizeHeadline": "보상 풀 $500,000 (대상 $50,000)",
+      "prizeDetail": "대상 $50,000 / 2등 $25,000 / 3등 $15,000 / 입선 10명 각 $2,500 + 프리미엄 크리에이터 보너스 풀",
+      "prizeUsdEstimate": 500000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (AKOOL 계정 필수)",
+      "efficiencyRank": 84,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "AKOOL 실질 사용 필수 (타 AI 툴 병행 가능)",
+      "specs": "30초 이상 (가상 영화 예고편·AI 단편·초현실 비주얼 3트랙) / 유튜브·틱톡·인스타 공개 + 해시태그(#AKOOLClash #AKOOLFilmChallenge #AIVideo #AIFilm) + 공식 폼 제출",
+      "caution": "영상 상단에 AKOOL 로고 고정 노출 필수 → 타 대회 중복 출품에 불리함.",
+      "tags": [
+        "영상",
+        "단편영화",
+        "고액상금",
+        "로고필수"
+      ],
+      "url": "https://akool.com/aifilmchallenge"
+    },
+    {
+      "id": "ai-winter-magic-2026-jp",
+      "name": "AI WINTER MAGIC 2026 (겨울 AI 영상 콘테스트)",
+      "platform": "Newtake × JACC",
+      "category": "global",
+      "region": "일본",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "deadlineDisplay": "2026-12-20 23:59 JST (연장됨)",
+      "statusType": "timed",
+      "prizeHeadline": "총 상금·상품 150만 엔 + 전광판 상영",
+      "prizeDetail": "상금·상품 총액 150만 엔 + 수상작 도쿄 시내 대형 전광판 송출",
+      "prizeUsdEstimate": 10000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 78,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Newtake 연동 및 생성형 AI 겨울 테마 영상",
+      "specs": "당초 12월 16일 마감에서 12월 20일 23:59 JST로 연장",
+      "caution": "일본 주최 행사이므로 해외 거주자 상금 수령·응모 약관 공식 페이지 확인 필요.",
+      "tags": [
+        "영상",
+        "겨울",
+        "일본",
+        "고액상금"
+      ],
+      "url": "https://jacio.or.jp/aiwintermagic2026/"
+    },
+    {
+      "id": "runninghub-invite-challenge",
+      "name": "RunningHub Invite Challenge (초대 챌린지)",
+      "platform": "RunningHub",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "deadline": "2026-12-20T23:59:00Z",
+      "deadlineDisplay": "2026-12-20 마감",
+      "statusType": "date",
+      "prizeHeadline": "1등 $900 / 2등 $600 / 3등 $300",
+      "prizeDetail": "1~3등 현금 총 $1,800 / 4~30등 1개월 멤버십 / 31~100등 $5 크리에이터 크레딧",
+      "prizeUsdEstimate": 2500,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 55,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "RunningHub 계정 초대·추천 기반 이벤트",
+      "specs": "작품 심사형이 아니라 초대 실적 랭킹 경쟁",
+      "caution": "창작 공모전이 아닌 레퍼럴(추천인) 챌린지.",
+      "tags": [
+        "레퍼럴",
+        "현금",
+        "크레딧"
+      ],
+      "url": "https://www.runninghub.ai"
+    },
+    {
+      "id": "aicu-new-year-card-2027",
+      "name": "AICU Create AI 연하장 콘테스트 2027 (C2612)",
+      "platform": "AICU",
+      "category": "global",
+      "region": "일본",
+      "mediaTypes": [
+        "image"
+      ],
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "deadlineDisplay": "표지 12-21 / 갤러리 2027-01-15",
+      "statusType": "date",
+      "prizeHeadline": "AICU Magazine Vol.32 표지·수록",
+      "prizeDetail": "신년호 잡지 표지 선정 및 온라인 갤러리 전시(현금 상금 없음)",
+      "prizeUsdEstimate": 0,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 45,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "생성형 AI 연하장 아트워크(툴 자유)",
+      "specs": "표지 부문 12-21 마감, 온라인 갤러리는 2027-01-15까지 오픈",
+      "caution": "현금·크레딧 보상이 아닌 포트폴리오·매거진 노출 목적.",
+      "tags": [
+        "이미지",
+        "연하장",
+        "일본"
+      ],
+      "url": "https://note.com"
+    },
+    {
+      "id": "az8-kling-unexpected-gift",
+      "name": "AZ8 × Kling Christmas Special \"The Unexpected Gift\"",
+      "platform": "AZ8 × Kling",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-22T23:59:00+09:00",
+      "deadlineDisplay": "작품 12-22 마감 (사전신청 12-10 종료)",
+      "statusType": "date",
+      "prizeHeadline": "$5,000 + Kling 100만 크레딧 풀",
+      "prizeDetail": "총 현금 $5,000 + Kling 전용 100만 크레딧 배분 (발표 12-25)",
+      "prizeUsdEstimate": 5000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (사전 등록 여부 확인 필수)",
+      "efficiencyRank": 60,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Kling 제작 툴 기반 '뜻밖의 선물' 테마 AI 단편",
+      "specs": "사전 크레딧 지원(최대 45,000 크레딧) 신청은 12월 10일 이미 마감됨",
+      "caution": "12-10 사전 미등록자의 일반 작품 제출 인정 여부를 az8.art 공지에서 먼저 확인 필요.",
+      "tags": [
+        "영상",
+        "Kling",
+        "크리스마스",
+        "크레딧",
+        "조건주의"
+      ],
+      "url": "https://az8.art"
+    },
+    {
+      "id": "picsart-winter-magic-nb3",
+      "name": "겨울 마법 챌린지 (Winter Magic Challenge)",
+      "platform": "Picsart × Nano Banana 3",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "image"
+      ],
+      "deadline": "2026-12-22T15:00:00Z",
+      "deadlineDisplay": "2026-12-23 00:00 KST (12-22 15:00 UTC)",
+      "statusType": "timed",
+      "prizeHeadline": "총 $25,000 (5명 × $5,000)",
+      "prizeDetail": "심사위원단 선정 5명에게 1인당 $5,000 현금 지급 (좋아요·조회수 무관, 12-25 발표)",
+      "prizeUsdEstimate": 25000,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료 (18세 이상)",
+      "efficiencyRank": 99,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "Nano Banana 3(나노 바나나 3) 핵심 생성 이미지 (외부 생성 후 업로드 가능)",
+      "specs": "계정당 최대 3장 / 가벼운 편집·크롭·색보정 허용 / 프랜차이즈 캐릭터·브랜드·미동의 실존인물 금지(일반 산타·눈사람 허용)",
+      "caution": "시간 대비 기대수익 최상급. 외부에서 Nano Banana 3로 생성한 기존 이미지도 바로 제출 가능.",
+      "tags": [
+        "이미지",
+        "Nano Banana 3",
+        "고액상금",
+        "강력추천"
+      ],
+      "url": "https://picsart.com/challenges"
+    },
+    {
+      "id": "magnific-kling-santa-auditions",
+      "name": "Santa Auditions AI Film Contest (산타 오디션)",
+      "platform": "Magnific × Kling 4.0",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-25T23:59:00Z",
+      "deadlineDisplay": "2026-12-25 마감 (발표 2027-01-14)",
+      "statusType": "date",
+      "prizeHeadline": "총 $50,000 (1등 $25,000)",
+      "prizeDetail": "1등 $25,000 / 2등 $15,000 / 3등 $10,000 현금 시상",
+      "prizeUsdEstimate": 50000,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료 (Magnific 내 Kling 4.0 생성 비용 발생)",
+      "efficiencyRank": 92,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "반드시 Magnific 플랫폼 내부 'Santa Auditions' Space의 Kling 4.0으로 제작",
+      "specs": "15~60초 창작 산타 후보 오디션 단편 / 720p 이상 / 9:16 또는 16:9 / SNS 공개(#SantaByMagnific, Magnific·Kling 태그) + Magnific 공식 폼 제출 필수",
+      "caution": "일반 Kling 웹사이트 생성분 불인정. 반드시 Magnific 내부 Space에서 프로젝트 선택 후 SNS 링크를 폼에 등록해야 함.",
+      "tags": [
+        "영상",
+        "Kling 4.0",
+        "고액상금",
+        "크리스마스"
+      ],
+      "url": "https://magnific.com/landings/santa-auditions",
+      "altUrl": "https://magnific.com"
+    },
+    {
+      "id": "pollo-christmas-challenge-2026",
+      "name": "Christmas Video / HappyWan Miracle Challenge",
+      "platform": "Pollo AI",
+      "category": "platform",
+      "region": "글로벌·일본",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineDisplay": "2026-12-25 23:59 JST (발표 2027-01-07~08)",
+      "statusType": "timed",
+      "prizeHeadline": "123,000엔 + 크레딧 10,000+ 풀",
+      "prizeDetail": "일본·MCP 트랙(Pollo MCP 2.0/HappyWan): 총 123,000엔 + 10,000 크레딧 / 글로벌 HappyWan 트랙: 부문별·공유·참가상 800~2,000 크레딧",
+      "prizeUsdEstimate": 1000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 79,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Pollo AI (Pollo MCP 2.0 / HappyWan) 사용",
+      "specs": "20~40초 (글로벌 일반 트랙 15초 이상) 크리스마스·겨울 테마 영상",
+      "caution": "일본 트랙과 글로벌 크레딧 트랙의 규칙이 다르므로 Pollo Challenges 탭에서 대상 트랙 확인 필요.",
+      "tags": [
+        "영상",
+        "크리스마스",
+        "크레딧",
+        "현금"
+      ],
+      "url": "https://pollo.ai/challenges"
+    },
+    {
+      "id": "xelta-global-creator-2026",
+      "name": "Xelta AI Global Creator Challenge 2026",
+      "platform": "Xelta AI",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-25T23:59:00Z",
+      "deadlineDisplay": "2026-12-25 마감 (발표 2027-01-01)",
+      "statusType": "date",
+      "prizeHeadline": "iPhone 18 Pro 외 추가 시상",
+      "prizeDetail": "메인 상품 iPhone 18 Pro + 추가 어워드 (창의성 25%·비주얼 25%·스토리 20%·AI 완성도 20%·전체 10%)",
+      "prizeUsdEstimate": 1500,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 74,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "AI 툴 제한 없음·주제 자유 (Xelta 공식 브랜드 키트 로고·인트로 삽입 필수)",
+      "specs": "인스타그램·유튜브·X 공개 게시(태그·해시태그 포함) 후 Xelta 공식 폼 링크 제출",
+      "caution": "Xelta 인트로·로고를 넣어야 하므로 타 대회 출품용 클린 마스터본을 따로 보관할 것.",
+      "tags": [
+        "영상",
+        "툴자유",
+        "경품"
+      ],
+      "url": "https://xelta.ai"
+    },
+    {
+      "id": "nexmuse-ai-mv-2027",
+      "name": "NEXMUSE AI Music Video Contest 2027 (넥스뮤즈 AI 뮤비)",
+      "platform": "NEXMUSE",
+      "category": "korea",
+      "region": "한국",
+      "mediaTypes": [
+        "video",
+        "audio"
+      ],
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineDisplay": "2026-12-28 23:59 KST",
+      "statusType": "timed",
+      "prizeHeadline": "총 2,100만 원 (대상 1,000만 원)",
+      "prizeDetail": "일반 16명(대상 1,000만·금상 300만·은상 100만·동상 30만×3·장려 10만×10) + 학생 16명 + 전문가 편곡·저작권 등록·데뷔 기회",
+      "prizeUsdEstimate": 15000,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 93,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "AI 음원(WAV) + AI 뮤직비디오 (툴 자유)",
+      "specs": "공식 홈페이지 서식 작성 + WAV 음원 + 유튜브 업로드 뮤비 링크를 이메일(aiartslab@gmail.com) 제출 / 1차 발표 2027-01-18, 시상 01-30",
+      "caution": "국내 무료 출품 공모전 중 상금 규모 최상위권(총 32명 수상으로 입상 확률 높음).",
+      "tags": [
+        "국내",
+        "뮤직비디오",
+        "영상",
+        "고액상금",
+        "무료"
+      ],
+      "url": "https://nexmuse.kr"
+    },
+    {
+      "id": "vidu-holiday-remix",
+      "name": "Vidu Holiday Remix Challenge (홀리데이 리믹스)",
+      "platform": "Vidu",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineDisplay": "2026-12-29 마감",
+      "statusType": "date",
+      "prizeHeadline": "1등 20,000 크레딧 (상위 20명)",
+      "prizeDetail": "1등 20,000 / 2등 10,000 / 3등 6,000 / 4~10등 각 3,000 / 11~20등 각 500 크레딧",
+      "prizeUsdEstimate": 400,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 76,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Vidu 공식 홀리데이 템플릿 리믹스 후 플랫폼 게시",
+      "specs": "리믹스 수 경쟁 방식 / 틱톡·쇼츠·릴스·X에 #ViduHoliday #Vidu 공유 시 추가 점수",
+      "caution": "작품 완성도보다 커뮤니티 리믹스 유입량·바이럴이 순위를 좌우함.",
+      "tags": [
+        "영상",
+        "Vidu",
+        "크레딧",
+        "리믹스"
+      ],
+      "url": "https://www.vidu.com"
+    },
+    {
+      "id": "kvic-ai-video-2026",
+      "name": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
+      "platform": "한국벤처투자 (KVIC)",
+      "category": "korea",
+      "region": "한국",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineDisplay": "2026-12-29 23:59 KST",
+      "statusType": "timed",
+      "prizeHeadline": "총 500만 원 (대상 2편 각 100만 원)",
+      "prizeDetail": "정책이해·성과확산 2개 부문 각 대상 100만·최우수 60만·우수 30만×3 (온누리상품권 지급)",
+      "prizeUsdEstimate": 3600,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료 (대한민국 국민 누구나)",
+      "efficiencyRank": 82,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "생성형 AI 활용 (툴 자유) / 개인 또는 3인 이하 팀(1편 출품)",
+      "specs": "1분 내외 9:16 세로 숏폼(1080×1920 이상, MP4) / '생성형 AI 활용' 문구 3초 이상 삽입 + 한국벤처투자 CI 삽입 필수",
+      "caution": "실존 기업·인물 사용 금지. 상금이 현금이 아닌 온누리상품권으로 지급됨.",
+      "tags": [
+        "국내",
+        "숏폼",
+        "영상",
+        "무료"
+      ],
+      "url": "https://www.kvic.or.kr",
+      "altUrl": "https://www.wevity.com"
+    },
+    {
+      "id": "metamorph-tapnow-winter",
+      "name": "MetaMorph × TapNow AI Film Competition (Winter)",
+      "platform": "TapNow × MetaMorph",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2026-12-30T23:59:00Z",
+      "deadlineDisplay": "2026-12-30 마감 (발표 2027-01-15)",
+      "statusType": "date",
+      "prizeHeadline": "£500 + 20,000 Tapies 크레딧",
+      "prizeDetail": "시즌 우승 £500 + 20,000 TapNow 크레딧 / 준우승 10,000 크레딧 + 2027 런던 MetaMorph 본선 진출",
+      "prizeUsdEstimate": 1000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 79,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "TapNow 워크플로우 연계 AI 단편",
+      "specs": "TapNow Arena 이벤트 페이지 접수",
+      "caution": "TapNow는 Chroma Awards 스폰서 툴 특별상 대상이기도 하므로 동시 전략 검토 유리.",
+      "tags": [
+        "영상",
+        "크레딧",
+        "현금",
+        "중복유리"
+      ],
+      "url": "https://app.tapnow.ai/event/72",
+      "altUrl": "https://metamorph-award.com"
+    },
+    {
+      "id": "civitai-holiday-tree-farm",
+      "name": "Civitai Holiday Tree Farm & Daily Challenges",
+      "platform": "Civitai",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "image"
+      ],
+      "deadline": "2026-12-31T23:59:00Z",
+      "deadlineDisplay": "2026-12-31 마감 (데일리 상시)",
+      "statusType": "date",
+      "prizeHeadline": "Buzz 크레딧 풀 · 프로필 보상",
+      "prizeDetail": "홀리데이 오너먼트 출품 + 일일 모델별 Daily Challenge + 커뮤니티 Crucibles Buzz 상금 풀",
+      "prizeUsdEstimate": 300,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 68,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Civitai 지정 일일 리소스·모델 생성 이미지",
+      "specs": "매일 테마 변경, 플랫폼 내부 Buzz 포인트 적립",
+      "caution": "현금 상금보다 Civitai 생성용 Buzz 축적용.",
+      "tags": [
+        "이미지",
+        "크레딧",
+        "데일리"
+      ],
+      "url": "https://civitai.com/challenges"
+    },
+    {
+      "id": "omni-tokyo-2027",
+      "name": "OMNI TOKYO 2027 (도쿄 국제 AI 영화제)",
+      "platform": "OMNI Festival",
+      "category": "global",
+      "region": "일본",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-01-01T23:59:00+09:00",
+      "deadlineDisplay": "2027-01-01 마감 (행사 01-16 도쿄)",
+      "statusType": "date",
+      "prizeHeadline": "총 50만 엔+ (단편·애니 각 10만 엔)",
+      "prizeDetail": "최우수 단편 10만 엔 / 최우수 애니 10만 엔 / 광고 5만 엔 / Kling 특별상 등",
+      "prizeUsdEstimate": 3500,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "출품비 무료",
+      "efficiencyRank": 88,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "AI 생성 단편·애니·광고 (툴 자유, Kling 사용 시 특별상 대상)",
+      "specs": "도쿄 디지털할리우드대학 현장 상영(2027-01-16) / FilmFreeway·공식 사이트 접수",
+      "caution": "무료 출품 + 툴 자유여서 Chroma·Flick 출품작과 중복 출품 효율 최상.",
+      "tags": [
+        "영상",
+        "영화제",
+        "무료",
+        "중복유리",
+        "일본"
+      ],
+      "url": "https://www.omnitokyo.com/2027/",
+      "altUrl": "https://filmfreeway.com/OMNITOKYO"
+    },
+    {
+      "id": "tripo-xmas-universe",
+      "name": "Tripo 3D × MakerWorld 'Xmas Universe' Challenge",
+      "platform": "Tripo 3D",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "3d"
+      ],
+      "deadline": "2027-01-03T23:59:00Z",
+      "deadlineDisplay": "Xmas Party 12-25 / MakerWorld 2027-01-03",
+      "statusType": "date",
+      "prizeHeadline": "총 $5,000~6,000+ (3D 프린터·연간권)",
+      "prizeDetail": "Bambu Lab 3D 프린터, Tripo Pro/Studio Max 연간권, 1,000 크레딧 등 (발표 01-13)",
+      "prizeUsdEstimate": 6000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 75,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Tripo 3D 생성 모델·오브젝트",
+      "specs": "12-24~25 Tripo Xmas Party 단기 이벤트 병행",
+      "caution": "3D 모델링·프린팅 중심 챌린지(영상 부문 아님).",
+      "tags": [
+        "3D",
+        "크리스마스",
+        "크레딧",
+        "경품"
+      ],
+      "url": "https://developers.tripo3d.ai/en/events/tripothon-s1"
+    },
+    {
+      "id": "omni-errata-2027-sydney",
+      "name": "OMNI: ERRATA 2027 (시드니 실험 AI 영화제)",
+      "platform": "OMNI / Splice Festival",
+      "category": "global",
+      "region": "호주",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-01-04T23:59:00+11:00",
+      "deadlineDisplay": "2027-01-04 마감 (상영 01-17 시드니)",
+      "statusType": "date",
+      "prizeHeadline": "시드니 극장 본선 20편 상영",
+      "prizeDetail": "본선 20편 Splice Festival 무대 상영 및 라이브 심사 어워드",
+      "prizeUsdEstimate": 0,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "출품비 무료",
+      "efficiencyRank": 65,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "AI 생성 실험 영상·글리치·스크린 아트 (툴 자유)",
+      "specs": "현금 상금 대신 해외 영화제 상영 크레딧·포트폴리오 확보용",
+      "caution": "상업적 영상보다 실험·아방가르드 성향.",
+      "tags": [
+        "영상",
+        "영화제",
+        "무료"
+      ],
+      "url": "https://www.omnitokyo.com/2027/"
+    },
+    {
+      "id": "pixverse-v7-prompt-challenge",
+      "name": "Prompt Challenge with PixVerse V7 (프롬프트 챌린지)",
+      "platform": "PixVerse",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-01-04T15:59:00-08:00",
+      "deadlineDisplay": "2027-01-05 08:59 KST (01-04 15:59 PST)",
+      "statusType": "timed",
+      "prizeHeadline": "총 $2,000 + 416,000 크레딧",
+      "prizeDetail": "1등 $250 + 30,000 크레딧 외 다수 순위별 현금·크레딧 배분",
+      "prizeUsdEstimate": 2000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 89,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "PixVerse V7 생성 크리스마스·연말 영상 + 프롬프트 라이브러리 공유 필수",
+      "specs": "V7 타임스탬프([0.0s])·네이티브 오디오 활용 시 유리 / 12월 16일 공식 발표",
+      "caution": "제출 프롬프트를 다른 사용자가 따라 만들 수 있도록 공개 공유해야 함.",
+      "tags": [
+        "영상",
+        "PixVerse V7",
+        "프롬프트",
+        "크레딧",
+        "현금"
+      ],
+      "url": "https://pixverse.ai",
+      "altUrl": "https://x.com/PixVerse"
+    },
+    {
+      "id": "siadaff-2027-korea",
+      "name": "서울국제AI광고영상제 (SIADAFF)",
+      "platform": "SIADAFF",
+      "category": "korea",
+      "region": "한국",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "deadlineDisplay": "2027-01-07 23:59 KST",
+      "statusType": "timed",
+      "prizeHeadline": "대상 100만 원 (총 160만 원 규모)",
+      "prizeDetail": "주제 'HIDDEN KOREA' — 광고·숏폼드라마·단편·애니메이션 부문",
+      "prizeUsdEstimate": 1100,
+      "hasCredits": false,
+      "isFree": false,
+      "entryFeeText": "유료 (성인 99,000원 / 청년 49,900원)",
+      "efficiencyRank": 30,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "생성형 AI 영상 (툴 자유)",
+      "specs": "국내·해외 참가 가능(해외 $35)",
+      "caution": "출품료(성인 99,000원) 대비 대상 상금(100만 원) 가성비가 낮아 신중 판단 필요.",
+      "tags": [
+        "국내",
+        "광고",
+        "유료출품",
+        "가성비주의"
+      ],
+      "url": "http://www.siadaff.com"
+    },
+    {
+      "id": "chroma-awards-s2",
+      "name": "The Chroma Awards Season 2 (구 Project Odyssey)",
+      "platform": "ElevenLabs (인큐베이팅)",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video",
+        "audio",
+        "3d"
+      ],
+      "deadline": "2027-01-07T23:45:00-08:00",
+      "deadlineDisplay": "2027-01-08 16:45 KST (01-07 23:45 PT)",
+      "statusType": "timed",
+      "prizeHeadline": "총 $450,000+ 현금 + $1M+ 툴 혜택",
+      "prizeDetail": "영화/TV $38K · 광고 $35K · 뮤비 $24K · 게임 $20.5K · 제작기 $17K · 학생 $60.5K + 스폰서 툴 특별상 $263,750 (발표 02-11)",
+      "prizeUsdEstimate": 450000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (18세 이상)",
+      "efficiencyRank": 100,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "툴 자유 — 스폰서 툴(Alibaba/Wan·TapNow·CapCut·Meshy·ElevenMusic 등) 포함 시 $263,750 특별상 자동 중복 응모",
+      "specs": "6개 대부문 51개 세부 카테고리 / 단편·예고편·광고·뮤비·웹게임·제작기 전방위 모집",
+      "caution": "이번 시즌 최대 규모·최고 레버리지 대회. Flick·OMNI TOKYO·PixVerse PTC와 동시 중복 출품 핵심 축.",
+      "tags": [
+        "영상",
+        "고액상금",
+        "무료",
+        "강력추천",
+        "중복유리"
+      ],
+      "url": "https://www.chromaawards.com",
+      "altUrl": "https://submit.chromaawards.com/"
+    },
+    {
+      "id": "adoba-beyond-2027",
+      "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+      "platform": "아도바 × 텐센트클라우드",
+      "category": "korea",
+      "region": "한국",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineDisplay": "2027-01-10 23:59 KST",
+      "statusType": "timed",
+      "prizeHeadline": "총 350만 원 + 100만+ 크레딧",
+      "prizeDetail": "대상 200만+30만 크레딧 / 최우수 100만+20만 / 우수 50만+10만 / 창의상 8명 각 5만 크레딧 + 글로벌 유통 특전",
+      "prizeUsdEstimate": 2500,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (국내 성인 누구나)",
+      "efficiencyRank": 85,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "adobaRo AIGC Studio 필수 활용",
+      "specs": "주제 '상상 속의 2027년' / 720p 이상 숏폼(500MB 이하)",
+      "caution": "반드시 adobaRo AIGC Studio 제작 워크플로우를 거쳐야 인정됨.",
+      "tags": [
+        "국내",
+        "숏폼",
+        "영상",
+        "크레딧",
+        "무료"
+      ],
+      "url": "https://aigc.adobaro.com/events"
+    },
+    {
+      "id": "bisff-ai-competition-2027",
+      "name": "제44회 부산국제단편영화제 AI 경쟁 부문",
+      "platform": "부산국제단편영화제 (BISFF)",
+      "category": "korea",
+      "region": "한국",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-01-11T23:59:00+09:00",
+      "deadlineDisplay": "2027-01-11 마감",
+      "statusType": "date",
+      "prizeHeadline": "인공지능상·MK2상 각 300만 원",
+      "prizeDetail": "인공지능상 300만 원 + Artefact MK2상 300만 원 (총 600만 원, 공신력 최상 영화제)",
+      "prizeUsdEstimate": 4300,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "공식 요강 확인",
+      "efficiencyRank": 86,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "주요 창작 과정에 생성형 AI 활용 필수 (툴 자유)",
+      "specs": "2026년 이후 완성된 30분 미만 AI 단편영화",
+      "caution": "'한국 최초 상영(Korea Premiere)' 원칙 적용 → 유튜브·SNS 전체 공개가 필수인 플랫폼 챌린지 출품작과 중복 출품 불가!",
+      "tags": [
+        "국내",
+        "영화제",
+        "단편영화",
+        "최초상영주의"
+      ],
+      "url": "https://www.bisff.org"
+    },
+    {
+      "id": "flick-ai-film-festival-2027",
+      "name": "Flick AI Film Festival 2027 (플릭 AI 영화제)",
+      "platform": "Flick",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-01-15T23:59:00-08:00",
+      "deadlineDisplay": "2027-01-15 마감",
+      "statusType": "date",
+      "prizeHeadline": "총 $27,500 (최우수상 $10,000)",
+      "prizeDetail": "최우수 작품상 $10,000 + 다수 부문별 상금 총 $27,500",
+      "prizeUsdEstimate": 27500,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "출품비 무료",
+      "efficiencyRank": 94,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "사용 AI 툴 완전 자유 (Flick 플랫폼 외 외부 툴 제작작 허용)",
+      "specs": "1~20분 AI 단편 (2026-03-01 이후 완성작) / SNS 공유(#FlickAIFilmFestival) + FilmFreeway/공식 제출",
+      "caution": "툴 제한 없고 출품 무료. Chroma Awards 출품작 그대로 중복 출품 강력 추천.",
+      "tags": [
+        "영상",
+        "단편영화",
+        "고액상금",
+        "무료",
+        "중복유리"
+      ],
+      "url": "https://flick.art",
+      "altUrl": "https://www.filmfreeway.com/FlickAIFilmFestival"
+    },
+    {
+      "id": "meshy-z-axis-awards",
+      "name": "Z-Axis Awards (세계 최대 3D·영상 AI 어워드)",
+      "platform": "Meshy",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "3d",
+        "video"
+      ],
+      "deadline": "2027-01-24T23:59:00-08:00",
+      "deadlineDisplay": "2027-01-24 마감 (발표 02-17, GDC 갈라)",
+      "statusType": "date",
+      "prizeHeadline": "총 $300,000 (트랙별 최대 $10,000)",
+      "prizeDetail": "Gaming · 3D Printing · Film & Visuals · Tabletop · XR · Robotics 6개 트랙 총 $300,000 + 파트너 크레딧",
+      "prizeUsdEstimate": 300000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 90,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "Meshy 3D 에셋 활용 (영상·VFX 트랙인 Film & Visuals 포함)",
+      "specs": "심사 01-25~02-14 / 3월 GDC 시상식",
+      "caution": "3D 에셋을 영상(Blender/언리얼/AI 영상 합성)에 활용하는 크리에이터에게 특히 유리.",
+      "tags": [
+        "3D",
+        "영상",
+        "고액상금",
+        "무료"
+      ],
+      "url": "https://www.meshy.ai/z-axis-awards"
+    },
+    {
+      "id": "tripo-tripothon-s15",
+      "name": "Tripothon S1.5 Game Jam: Chapter Zero",
+      "platform": "Tripo 3D",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "3d"
+      ],
+      "deadline": "2027-01-31T23:59:00-08:00",
+      "deadlineDisplay": "2027-01-31 마감",
+      "statusType": "date",
+      "prizeHeadline": "총 $100,000 + UGC 건당 $10",
+      "prizeDetail": "총 $100,000 현금 풀 + 조건 충족 UGC 게시물 건당 $10 + GDC 2027 쇼케이스",
+      "prizeUsdEstimate": 100000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 80,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Tripo 3D 활용 인터랙티브 게임·프로토타입",
+      "specs": "게임 잼 형식(영상 단독 출품 아님)",
+      "caution": "실제 플레이 가능한 게임·3D 인터랙티브 빌드 요구.",
+      "tags": [
+        "3D",
+        "게임",
+        "고액상금",
+        "무료"
+      ],
+      "url": "https://developers.tripo3d.ai/en/events/tripothon-s1"
+    },
+    {
+      "id": "cheotseon-ai-maker-2027",
+      "name": "제1회 AI 창작·메이커 온라인 등단전 '첫선'",
+      "platform": "실속플러스",
+      "category": "korea",
+      "region": "한국",
+      "mediaTypes": [
+        "video",
+        "image",
+        "audio"
+      ],
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "deadlineDisplay": "2027-01-31 마감",
+      "statusType": "date",
+      "prizeHeadline": "총 20만 원 (1등 10만 원)",
+      "prizeDetail": "1등 10만·2등 6만·3등 4만 + 출품 배지·인터뷰·등단관 등재",
+      "prizeUsdEstimate": 150,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 48,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "AI 활용 창작물 전반 (영상·웹툰·음악·일러스트·앱 등)",
+      "specs": "작품명·한 줄 소개·링크 제출(약 3분 소요)",
+      "caution": "상금은 소액이나 기존 작품 링크만으로 3분 컷 초간단 출품 가능.",
+      "tags": [
+        "국내",
+        "초간단",
+        "무료"
+      ],
+      "url": "https://www.google.com/search?q=%EC%A0%9C1%ED%9A%8C+AI+%EC%B0%BD%EC%9E%91+%EB%A9%94%EC%9D%B4%EC%BB%A4+%EC%98%A8%EB%9D%BC%EC%9D%B8+%EB%93%B1%EB%8B%A8%EC%A0%84+%EC%B2%AB%EC%84%A0"
+    },
+    {
+      "id": "bloom-ai-video-2027-jp",
+      "name": "BLOOM 생성 AI 영상 콘테스트 2027",
+      "platform": "C3Film × LightKing",
+      "category": "global",
+      "region": "일본",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-02-08T23:59:00+09:00",
+      "deadlineDisplay": "2027-02-08 마감",
+      "statusType": "date",
+      "prizeHeadline": "총 상금 100만 엔",
+      "prizeDetail": "실사/하이브리드 부문 그랑프리 + 애니메이션 부문 그랑프리 + 심사위원 특별상 총 100만 엔",
+      "prizeUsdEstimate": 6700,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 85,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "생성형 AI 영상 (툴 자유, 풀 AI 또는 실사 하이브리드)",
+      "specs": "1~3분 단편 영상 (실사·애니 2개 트랙)",
+      "caution": "시간 여유가 충분해 완성도 높은 1~3분 신작 기획에 적합.",
+      "tags": [
+        "영상",
+        "일본",
+        "단편영화",
+        "무료"
+      ],
+      "url": "https://bloom-aicontest.com"
+    },
+    {
+      "id": "eu-china-ai-cinema-2027",
+      "name": "EU–China AI Cinema Competition 2027",
+      "platform": "EU–China Film Festival",
+      "category": "global",
+      "region": "유럽",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": "2027-03-15T23:59:00+01:00",
+      "deadlineDisplay": "2027-03-15 마감",
+      "statusType": "date",
+      "prizeHeadline": "총 €18,000 (18편 × €1,000)",
+      "prizeDetail": "18개 수상작 각 €1,000 상금 + 브뤼셀 공식 극장 상영",
+      "prizeUsdEstimate": 19500,
+      "hasCredits": false,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 83,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "'Human-led, AI-enabled' (인간 주도 AI 단편, 툴 자유)",
+      "specs": "글로벌 오픈 콜, 수상작 수가 18편으로 넓은 편",
+      "caution": "상영·인간 서사 비중을 중시함.",
+      "tags": [
+        "영상",
+        "영화제",
+        "고액상금",
+        "무료"
+      ],
+      "url": "https://www.eucnff.com/ai-cinema/"
+    },
+    {
+      "id": "runway-aif-2027",
+      "name": "Runway AI Festival (AIF) 2027",
+      "platform": "Runway",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video",
+        "image",
+        "3d"
+      ],
+      "deadline": "2027-04-05T11:59:59-04:00",
+      "deadlineDisplay": "2027-04-06 00:59 KST (04-05 11:59 ET)",
+      "statusType": "timed",
+      "prizeHeadline": "총 $100,000+ (대상 $50,000 + 100만 크레딧)",
+      "prizeDetail": "영화 그랑프리 $50,000 + 1,000,000 Runway 크레딧 / 광고·디자인·패션·게임 부문 Gold·Silver 시상 + 뉴욕·도쿄 상영",
+      "prizeUsdEstimate": 100000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 96,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "생성형 AI 영상 핵심 포함 (영화 트랙 3~10분 완결 서사 단편)",
+      "specs": "영화·광고·디자인·패션·게임 5대 트랙 / 세계 최고 권위 AI 영화제",
+      "caution": "장기 프로젝트 메인 타겟으로 최상. 3~10분 완성도 높은 서사 구조 필수.",
+      "tags": [
+        "영상",
+        "Runway",
+        "고액상금",
+        "크레딧",
+        "무료",
+        "강력추천"
+      ],
+      "url": "https://aif.runwayml.com/"
+    },
+    {
+      "id": "ai-fusion-present-pixverse",
+      "name": "AI FUSION PRESENT (연말연시 영상 콘테스트)",
+      "platform": "AI FUSION FES × PixVerse",
+      "category": "platform",
+      "region": "일본·글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "X 원문 마감일 확인 필요 (선착순 100명)",
+      "statusType": "check",
+      "prizeHeadline": "선착순 100명: 10,000 크레딧 + Pro 1개월",
+      "prizeDetail": "부문별 선착순 100명 참가 혜택(크레딧 10,000 + PixVerse Pro 1개월 / 기존 유료 회원은 크레딧 10,000 코드 + 대체 혜택) + 크리스마스·세뱃돈 상금",
+      "prizeUsdEstimate": 500,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (선착순 마감 주의)",
+      "efficiencyRank": 91,
+      "featured": true,
+      "fromUserImage": true,
+      "toolReq": "PixVerse V7 생성 영상 중심 오리지널 작품 (길이 제한 없음)",
+      "specs": "기존 유료 플랜 이용자는 신청 시 현재 플랜명 필수 선택(플랜 보호)",
+      "caution": "선착순 100명 혜택이므로 최우선으로 X 스레드 답글 ②·④ 신청 폼 확인 권장.",
+      "tags": [
+        "영상",
+        "PixVerse V7",
+        "크레딧",
+        "선착순"
+      ],
+      "url": "https://tosu-designer.com/ai-fusion/",
+      "altUrl": "https://x.com/search?q=%22AI%20FUSION%20PRESENT%22%20PixVerse&f=live"
+    },
+    {
+      "id": "topview-canvas-contest",
+      "name": "Topview Canvas 공식 콘테스트 (Storytelling Contest)",
+      "platform": "Topview",
+      "category": "platform",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "실시간 접수 중 1건 (앱 내 마감 확인)",
+      "statusType": "check",
+      "prizeHeadline": "총 $120,000+ 상금 + 150,000+ 크레딧",
+      "prizeDetail": "75개 글로벌 어워드 + Creator Support Program 통해 제작용 최대 1,000 Topview 크레딧 별도 신청 가능",
+      "prizeUsdEstimate": 120000,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 87,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Topview Canvas 워크플로우 (Film·Vertical Short·Animation·Commercial·Amateur)",
+      "specs": "Topview MCP 실시간 API 기준 현재 접수 중 1건 활성 확인 (기존 T1 챌린지는 12-06 종료)",
+      "caution": "정확한 잔여 마감일은 Topview Canvas 콘테스트 제출 메뉴에서 직접 확인 필요.",
+      "tags": [
+        "영상",
+        "Topview",
+        "고액상금",
+        "크레딧"
+      ],
+      "url": "https://www.topview.ai"
+    },
+    {
+      "id": "pixverse-ptc-cpp",
+      "name": "PixVerse Post-To-Credits (PTC / CPP 2.0 상시 환급)",
+      "platform": "PixVerse",
+      "category": "ongoing",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "상시 운영 (주간 정산)",
+      "statusType": "ongoing",
+      "prizeHeadline": "주간 최대 100,000 / 수상 최대 300,000 크레딧",
+      "prizeDetail": "SNS 게시 주간 환급 + 외부 AI 영화제(2분+) 출품 시 10,000~30,000 크레딧 / 입선·수상 시 50,000~300,000 크레딧",
+      "prizeUsdEstimate": 1300,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (크리에이터 파트너 신청)",
+      "efficiencyRank": 95,
+      "featured": true,
+      "fromUserImage": false,
+      "toolReq": "PixVerse 생성 영상 포함(타 AI 영화제 출품작도 인정)",
+      "specs": "Chroma·Flick·OMNI 등 외부 영화제 출품 증빙만으로 대량 크레딧 회수 가능",
+      "caution": "지급된 보너스 크레딧은 유효기간이 있으므로 수령 후 소진 주기 확인 필수.",
+      "tags": [
+        "영상",
+        "PixVerse",
+        "크레딧",
+        "상시",
+        "중복유리"
+      ],
+      "url": "https://pixverse.ai"
+    },
+    {
+      "id": "higgsfield-wcc-weekly",
+      "name": "Higgsfield WCC (주간 크리에이터 챌린지)",
+      "platform": "Higgsfield",
+      "category": "ongoing",
+      "region": "글로벌",
+      "mediaTypes": [
+        "video"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "매주 순환 (WCC#9 곧 오픈)",
+      "statusType": "ongoing",
+      "prizeHeadline": "매주 대량 생성 크레딧 풀",
+      "prizeDetail": "매주 수요일 전후 새 테마 오픈 (WCC#8 12-15 마감 → #9 오픈 대기)",
+      "prizeUsdEstimate": 500,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료 (구독자 참여)",
+      "efficiencyRank": 77,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Higgsfield Cinema Studio 활용",
+      "specs": "주간 제약 조건(예: 120초 바스트샷 고정 등)에 맞춘 단편 제출",
+      "caution": "마감 주기가 1주일로 짧으므로 매주 수~목요일 공식 Contests 탭 확인.",
+      "tags": [
+        "영상",
+        "Higgsfield",
+        "크레딧",
+        "상시"
+      ],
+      "url": "https://higgsfield.ai/contests"
+    },
+    {
+      "id": "nightcafe-daily",
+      "name": "NightCafe Daily Challenges & 홀리데이 특별전",
+      "platform": "NightCafe",
+      "category": "ongoing",
+      "region": "글로벌",
+      "mediaTypes": [
+        "image"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "매일 순환 (상시)",
+      "statusType": "ongoing",
+      "prizeHeadline": "매일 크레딧·배지 보상",
+      "prizeDetail": "Holiday Ornaments, 80s/90s Retro-Futurism Holiday Edition 등 일일 투표 보상",
+      "prizeUsdEstimate": 50,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 58,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "NightCafe 이미지 생성",
+      "specs": "커뮤니티 상호 투표 기반",
+      "caution": "현금 상금 없는 소규모 크레딧 파밍형.",
+      "tags": [
+        "이미지",
+        "크레딧",
+        "상시"
+      ],
+      "url": "https://creator.nightcafe.studio/challenges"
+    },
+    {
+      "id": "tensorart-winter-campaigns",
+      "name": "Tensor.Art 연말 모델 캠페인 (Hunyuan / WAN 2.6)",
+      "platform": "Tensor.Art",
+      "category": "ongoing",
+      "region": "글로벌",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "deadline": null,
+      "deadlineDisplay": "12월 상시 순환",
+      "statusType": "ongoing",
+      "prizeHeadline": "플랫폼 크레딧·퀘스트 보상",
+      "prizeDetail": "Hunyuan Treasure Map Quest, WAN 2.6 생성·학습 캠페인 등 수시 진행",
+      "prizeUsdEstimate": 100,
+      "hasCredits": true,
+      "isFree": true,
+      "entryFeeText": "무료",
+      "efficiencyRank": 60,
+      "featured": false,
+      "fromUserImage": false,
+      "toolReq": "Tensor.Art 내 지정 모델 활용",
+      "specs": "웹 이벤트 탭에서 활성 퀘스트 확인",
+      "caution": "개별 퀘스트 종료일이 짧게 바뀜.",
+      "tags": [
+        "이미지",
+        "영상",
+        "크레딧",
+        "상시"
+      ],
+      "url": "https://tensor.art"
+    }
+  ],
+  "otherFestivals": [
+    {
+      "name": "Berlin AI Film Festival",
+      "deadline": "2026-12-31",
+      "note": "베를린 상영 중심 (출품료 확인)",
+      "url": "https://aifilmcontests.com"
+    },
+    {
+      "name": "Global AI Music Video Awards (GAIMVA)",
+      "deadline": "2027-01-01",
+      "note": "AI 뮤직비디오 국제 어워드",
+      "url": "https://aifilmcontests.com"
+    },
+    {
+      "name": "Napoli AI Film Festival (이탈리아)",
+      "deadline": "2027-01-10",
+      "note": "이탈리아 현지 상영",
+      "url": "https://aifilmcontests.com"
+    },
+    {
+      "name": "Hollywood AI Short Film Awards (HASFA)",
+      "deadline": "2027-01-11",
+      "note": "LA 슈퍼볼 주간 시상 (02-13)",
+      "url": "https://aifilmcontests.com"
+    },
+    {
+      "name": "AI Visual Awards (1st Edition)",
+      "deadline": "2027-01-20",
+      "note": "온라인 1회 + NY/LA 오프라인 상영권",
+      "url": "https://aivisualawards.com"
+    },
+    {
+      "name": "World AI Film Festival (LA Edition)",
+      "deadline": "2027-01-20",
+      "note": "칸 결선(04-06) 연계 순회전",
+      "url": "https://aifilmcontests.com"
+    },
+    {
+      "name": "LundinStudio AI Film Festival",
+      "deadline": "2027-01-21",
+      "note": "글로벌 단편 영화제",
+      "url": "https://aifilmcontests.com"
+    },
+    {
+      "name": "AI London Film Festival 2027",
+      "deadline": "2027-02-24",
+      "note": "런던 극장 상영 (비현금)",
+      "url": "https://onlinevideocontests.com"
+    }
+  ],
+  "closedOrInactive": [
+    {
+      "platform": "Higgsfield RUN:TIME / Talent / WCC#8",
+      "status": "직전 마감 (12-13 / 11월 말 / 12-15)"
+    },
+    {
+      "platform": "Cascade × Seedance Greenlight",
+      "status": "직전 마감 (12-15, $65,000)"
+    },
+    {
+      "platform": "1 Billion Followers Summit (Seedance)",
+      "status": "접수 마감 (11-20~12-05, 현재 투표 중)"
+    },
+    {
+      "platform": "Kling 자체 Image 4.0 Contest",
+      "status": "직전 마감 (12-03~06)"
+    },
+    {
+      "platform": "Topview T1 Challenge",
+      "status": "직전 마감 (12-06)"
+    },
+    {
+      "platform": "HeyGen Video Contest 2026",
+      "status": "직전 마감 (12-01~02)"
+    },
+    {
+      "platform": "ElevenLabs 'The Year of More'",
+      "status": "종료 (12-01 대상 발표 완료)"
+    },
+    {
+      "platform": "SVAIFF Korea / Global AI IDOL",
+      "status": "접수 마감 (11-25, 12-17 쇼케이스)"
+    },
+    {
+      "platform": "Suno Holiday Remix Contest",
+      "status": "2025년 행사 (2026년 12월은 리믹스 기능만 공개)"
+    },
+    {
+      "platform": "Hailuo(MiniMax)·Luma·Pika·Midjourney·Freepik·Leonardo·Krea·OpenArt·SeaArt·Dreamina",
+      "status": "2026-12 현재 대규모 공개 현금 콘테스트 미개최 (앱·디스코드 소규모 수시)"
+    }
+  ]
+}
